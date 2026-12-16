@@ -11,7 +11,7 @@
 
 > **⚠️ For lab, CTF, and authorized testing only.**
 > Do not run this against any machine you do not own or have written
-> permission to test. See [Disclaimer](#disclaimer).
+> permission to test. 
 
 Rupy is a lightweight Remote Code Executor and a Command sender. 
 It works by starting an local-hosted HTTP Server in the background which listens for POST Requests with a **Powershell** command sent as attached **JSON**
