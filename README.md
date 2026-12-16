@@ -51,7 +51,7 @@ POTENTIAL_WEBHOOK = "WEBHOOK"   # your webhook ( stray from using a discord webh
 FORWARD_URL       = "https://example.com/endpoint"  # optional backup; leave as-is to disable
 ```
 
-Configuring Controller.rb
+## Configuring Controller.rb
 ```SERVER            = "http://127.0.0.1:8080"
 AUTH_HEADER_NAME  = "X-Required-Header"
 AUTH_HEADER_VALUE = "rupy"        # must equal required_header above
