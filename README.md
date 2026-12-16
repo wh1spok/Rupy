@@ -1,6 +1,6 @@
 # Rupy
 
-![description](main/image.png)
+![description](image.png)
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)
 ![Ruby](https://img.shields.io/badge/ruby-3.0%2B-red?logo=ruby&logoColor=white)
