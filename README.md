@@ -20,7 +20,7 @@ sent from the controller: **Controller.rb** | The Server will only accept and pa
 Then after it's parsed, the json is listed as a variable called **data**, and executed through subprocess on the client's machine. The output of the command **"stderr"**
 is then sent to either a Self Hosted Webhook or as backup - a second forward URL.
 
-# Builder
+## Builder
 Rupy also comes with a client builder, just asks the User for certain information.
 
 **1** - Required Header
@@ -35,29 +35,27 @@ Then, it'll write the file using a preset Template identical to the code of **Ru
 
 You can call Rupy from your terminal instead of going to the menu and selecting through the menu.
 
-## CLI flags
-Rupy.py also works non-interactively:
-
-bash
+```bash
 python Rupy.py --startserver    # start the listener
 python Rupy.py --infocheck      # show current config
 python Rupy.py --build          # run the client builder
 No flag → interactive menu.
+```
 
 
 
-# Configuring Rupy.py
+# Configuring Rupy
 
-required_header   = "rupy"                          # change this
+```required_header   = "rupy"                          # change this
 POTENTIAL_WEBHOOK = "WEBHOOK"   # your webhook ( stray from using a discord webhook )
 FORWARD_URL       = "https://example.com/endpoint"  # optional backup; leave as-is to disable
+```
 
-
-# Configuring Controller.rb
-SERVER            = "http://127.0.0.1:8080"
+Configuring Controller.rb
+```SERVER            = "http://127.0.0.1:8080"
 AUTH_HEADER_NAME  = "X-Required-Header"
 AUTH_HEADER_VALUE = "rupy"        # must equal required_header above
-
+```
 
 ## Requirements
 
@@ -67,5 +65,6 @@ AUTH_HEADER_VALUE = "rupy"        # must equal required_header above
 
 ```bash
 pip install requests colorama
+```
 
 
